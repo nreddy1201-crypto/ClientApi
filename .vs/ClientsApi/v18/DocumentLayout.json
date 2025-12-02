@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\personal\\ClientsApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|c:\\personal\\clientsapi\\clientsapi\\clientsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|solutionrelative:clientsapi\\clientsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|c:\\personal\\clientsapi\\clientsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|solutionrelative:clientsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|c:\\personal\\clientsapi\\clientsapi\\services\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|solutionrelative:clientsapi\\services\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|c:\\personal\\clientsapi\\clientsapi\\services\\csvclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|solutionrelative:clientsapi\\services\\csvclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|c:\\personal\\clientsapi\\clientsapi\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|solutionrelative:clientsapi\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|c:\\personal\\clientsapi\\clientsapi\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539546BB-6923-4583-B4D5-71B9AEEE6A0D}|ClientsApi\\ClientsApi.csproj|solutionrelative:clientsapi\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientsApi.csproj",
+              "DocumentMoniker": "C:\\personal\\ClientsApi\\ClientsApi\\ClientsApi.csproj",
+              "RelativeDocumentMoniker": "ClientsApi\\ClientsApi.csproj",
+              "ToolTip": "C:\\personal\\ClientsApi\\ClientsApi\\ClientsApi.csproj",
+              "RelativeToolTip": "ClientsApi\\ClientsApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T17:32:00.074Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\personal\\ClientsApi\\ClientsApi\\Program.cs",
+              "RelativeDocumentMoniker": "ClientsApi\\Program.cs",
+              "ToolTip": "C:\\personal\\ClientsApi\\ClientsApi\\Program.cs",
+              "RelativeToolTip": "ClientsApi\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:32:00.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\personal\\ClientsApi\\ClientsApi\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "ClientsApi\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\personal\\ClientsApi\\ClientsApi\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "ClientsApi\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:32:00.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CsvClientRepository.cs",
+              "DocumentMoniker": "C:\\personal\\ClientsApi\\ClientsApi\\Services\\CsvClientRepository.cs",
+              "RelativeDocumentMoniker": "ClientsApi\\Services\\CsvClientRepository.cs",
+              "ToolTip": "C:\\personal\\ClientsApi\\ClientsApi\\Services\\CsvClientRepository.cs",
+              "RelativeToolTip": "ClientsApi\\Services\\CsvClientRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:32:00.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "C:\\personal\\ClientsApi\\ClientsApi\\Services\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "ClientsApi\\Services\\IClientRepository.cs",
+              "ToolTip": "C:\\personal\\ClientsApi\\ClientsApi\\Services\\IClientRepository.cs",
+              "RelativeToolTip": "ClientsApi\\Services\\IClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:32:00.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\personal\\ClientsApi\\ClientsApi\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "ClientsApi\\Models\\Client.cs",
+              "ToolTip": "C:\\personal\\ClientsApi\\ClientsApi\\Models\\Client.cs",
+              "RelativeToolTip": "ClientsApi\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:32:00.249Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
